@@ -1,0 +1,13 @@
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem;
+  background-color: #000022; /* Slightly lighter than main background */
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.clock, .prayer-times {
+  font-size: 1rem;
+  color: #FFD700; /* Gold */
+}
